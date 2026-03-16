@@ -1,0 +1,47 @@
+body{
+font-family: Arial;
+text-align: center;
+background:#f2f2f2;
+}
+
+.form{
+margin-bottom:20px;
+}
+
+input{
+padding:8px;
+margin:5px;
+width:250px;
+}
+
+button{
+padding:8px 15px;
+cursor:pointer;
+}
+
+.post{
+background:white;
+width:300px;
+margin:20px auto;
+padding:15px;
+border-radius:5px;
+box-shadow:0 0 5px grey;
+}
+
+.post img{
+width:100%;
+height:auto;
+}
+
+.commentSection{
+margin-top:10px;
+}
+
+.commentSection input{
+width:70%;
+}
+
+.commentList{
+list-style:none;
+padding:0;
+}
